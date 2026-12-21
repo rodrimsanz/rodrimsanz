@@ -8,7 +8,7 @@
 
 ## About
 
-I am a PhD researcher at UPV in Valencia, working on quantum architectures and quantum algorithms. Before that, I graduated with distinction from the MSc in Quantum Information at Sorbonne University and did research stays at Quandela in (Paris) and at Johannes Gutenberg University (Mainz). Along the way I have worked with real quantum hardware, both photonic and trapped-ion.
+I am a PhD researcher at UPV in Valencia, working on quantum architectures and quantum algorithms. Before that, I graduated with distinction from the MSc in Quantum Information at Sorbonne University and did research stays at Quandela (Paris) and at Johannes Gutenberg University (Mainz). Along the way I have worked with real quantum hardware, both photonic and trapped-ion.
 
 ## Featured project
 
