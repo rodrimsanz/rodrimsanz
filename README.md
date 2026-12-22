@@ -22,4 +22,4 @@ I am a PhD researcher at UPV in Valencia, working on quantum architectures and q
 
 ## Stack
 
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stack-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/stack-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img alt="Python, PennyLane, Qiskit, Perceval. Hardware: IBM Quantum, QuEra Aquila, Quandela Ascella, Mainz trapped ions. Git, tests, CI, LaTeX." src="assets/stack-light.svg" width="100%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stack-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/stack-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img alt="Python, PennyLane, Qiskit, Perceval. QPUs: trapped ion, neutral atom, photonic." src="assets/stack-light.svg" width="100%"></picture>
