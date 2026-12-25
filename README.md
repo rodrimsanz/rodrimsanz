@@ -28,6 +28,10 @@ I am a PhD researcher at UPV in Valencia, working on quantum architectures and q
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/sobolev-card-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/sobolev-card-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/sobolev-card-dark.svg"><img alt="quantum-sobolev-training: Quantum circuits that learn functions and their derivatives. Curves and differential equations. Python, PennyLane, JAX, tests." src="assets/sobolev-card-light.svg" width="100%"></picture>
 </a>
 
+<a href="https://github.com/rodrimsanz/ai-open-problems">
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/open-card-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/open-card-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/open-card-dark.svg"><img alt="ai-open-problems: Open problems attacked with AI assistance. First one: the T-count of multiplication in GF(8). Python, SAT solver." src="assets/open-card-light.svg" width="100%"></picture>
+</a>
+
 ## Earlier projects
 
 <p align="center">
