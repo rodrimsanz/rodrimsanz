@@ -12,13 +12,33 @@ I am a PhD researcher at UPV in Valencia, working on quantum architectures and q
 
 ## Featured projects
 
+<a href="https://github.com/rodrimsanz/multiphoton-interference-benchmark">
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/photons-card-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/photons-card-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/photons-card-dark.svg"><img alt="multiphoton-interference-benchmark: How identical are n photons? A Fourier interferometer tells. Simulations of arXiv:2601.10289. Python, notebook, tests." src="assets/photons-card-light.svg" width="100%"></picture>
+</a>
+
 <a href="https://github.com/rodrimsanz/vqa-ansatz-dse">
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/vqa-card-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/vqa-card-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/vqa-card-dark.svg"><img alt="vqa-ansatz-dse: cost-aware design-space exploration of variational ansätze. IEEE Transactions on Quantum Engineering." src="assets/vqa-card-light.svg" width="100%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/vqa-card-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/vqa-card-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/vqa-card-dark.svg"><img alt="vqa-ansatz-dse: Cost-aware design-space exploration of variational ansätze. IEEE Transactions on Quantum Engineering. Python, PennyLane, tests." src="assets/vqa-card-light.svg" width="100%"></picture>
 </a>
 
 <a href="https://github.com/rodrimsanz/quantum-process-tomography">
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/qpt-card-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/qpt-card-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/qpt-card-dark.svg"><img alt="quantum-process-tomography: what a quantum gate really does, for one, two and n qubits. Real data from a trapped-ion quantum computer." src="assets/qpt-card-light.svg" width="100%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/qpt-card-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/qpt-card-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/qpt-card-dark.svg"><img alt="quantum-process-tomography: What a quantum gate really does, for one, two and n qubits. Real data from a trapped-ion quantum computer. Python, notebooks, tests." src="assets/qpt-card-light.svg" width="100%"></picture>
 </a>
+
+<a href="https://github.com/rodrimsanz/quantum-sobolev-training">
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/sobolev-card-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/sobolev-card-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/sobolev-card-dark.svg"><img alt="quantum-sobolev-training: Quantum circuits that learn functions and their derivatives. Curves and differential equations. Python, PennyLane, JAX, tests." src="assets/sobolev-card-light.svg" width="100%"></picture>
+</a>
+
+<a href="https://github.com/rodrimsanz/ai-open-problems">
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/open-card-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/open-card-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/open-card-dark.svg"><img alt="ai-open-problems: Open problems attacked with AI assistance. First one: the T-count of multiplication in GF(8). Python, SAT solver." src="assets/open-card-light.svg" width="100%"></picture>
+</a>
+
+## Earlier projects
+
+<p align="center">
+<a href="https://github.com/rodrimsanz/FockSpace_QuantumWalk"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/fock-card-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/fock-card-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/fock-card-dark.svg"><img alt="FockSpace_QuantumWalk: Walk on oscillator levels." src="assets/fock-card-light.svg"></picture></a>
+<a href="https://github.com/rodrimsanz/Qapture"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/qapture-card-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/qapture-card-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/qapture-card-dark.svg"><img alt="Qapture: Neutral atoms for CO₂ capture." src="assets/qapture-card-light.svg"></picture></a>
+<a href="https://github.com/rodrimsanz/Nonlinear-transformations-of-quantum-amplitudes"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/master-card-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/master-card-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/master-card-dark.svg"><img alt="master-projects: Two MSc reports, with code." src="assets/master-card-light.svg"></picture></a>
+</p>
 
 ## Stack
 
